@@ -17,7 +17,7 @@ function Hero(){
                 <p className="text-zinc-400 leading-relaxed max-w-xl">
                     7th semester Computer Science student at Bina Nusantara University, currently
                     interning at Apple Developer Academy @ BINUS, Tangerang, where I build iOS apps
-                    with Swift and SwiftUI. I'm looking to apply this experience to frontend development for the web!
+                    with Swift and SwiftUI. I'm looking to apply this experience to frontend development!
                 </p>
 
                 <img src="/projects-web/profile.jpg"
