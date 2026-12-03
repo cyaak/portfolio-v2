@@ -34,6 +34,13 @@ function Hero(){
                         GitHub
                     </a>
 
+                    <a href="/projects-web/resume%20latest%20revision.pdf"
+                        download="Patricia-Putri-Gautama-CV.pdf"
+                        className="px-6 py-3 bg-amber-400 text-zinc-900 font-semibold rounded-lg hover:bg-amber-300 transition-colors"
+                        >
+                        Download CV
+                    </a>
+
                     <a href="#contact"
                         className="px-6 py-3 border border-zinc-600 rounded-lg hover:border-zinc-400 transition-colors"
                         >
